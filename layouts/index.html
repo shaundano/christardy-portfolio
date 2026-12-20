@@ -23,7 +23,7 @@
 
   {{ with site.GetPage "/talks" }}
     <h2>{{ .Title }}</h2>
-    {{ .Content }}
+    <div class="talks">{{ .Content }}</div>
   {{ end }}
 
   {{ with site.GetPage "/awards" }}

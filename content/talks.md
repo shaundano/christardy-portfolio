@@ -5,17 +5,22 @@ build:
   list: never
 ---
 
-**Just In Time, Casually Explained**  
-CPSC 532A: World Models & Artificial Intelligence, UBC (Kelsey Allen), November 2026  
-Paper: [“Just in Time” World Modeling Supports Human Planning and Reasoning](https://arxiv.org/abs/2601.14514), Tony Chen et al., 2026  
-\[[slides](https://docs.google.com/presentation/d/1IJnxmdE8Bhhg58ZYsMJfHAdpM3E2vuIPMGbPtYQn0Nc/edit)\]
+#### Casually Explained Series
 
-**ETA, Casually Explained**  
-CPSC 532X: Test Time Adaptation + Adaptive Computation, UBC (Evan Shelhamer), October 2026  
-Paper: [Efficient Test-Time Model Adaptation without Forgetting](https://arxiv.org/abs/2204.02610), Shuaicheng Niu et al., 2022  
-\[[slides](https://docs.google.com/presentation/d/1GBS92f6hle1iTAmHX8Ud8JSL14ucd-ExrqaXOJ7OF_o/edit)\]
+**Computer-Use Agents** \[[slides](https://docs.google.com/presentation/d/1SE-3tj-YhBb6Eb9nzFoD8bDS64I1kacR9oA-M_MaRUU/edit)\]
 
-**Training on test data isn't cheating**  
-PLAI reading group, September 2026  
-Paper: [Test-Time Training with Self-Supervision for Generalization under Distribution Shifts](https://arxiv.org/abs/1909.13231), Yu Sun et al., 2019  
-\[[slides](https://docs.google.com/presentation/d/1jKEHpKrRKVyXp4NpHmzl2tx_nqn5iN18dvS259FXnSo/edit?slide=id.p#slide=id.p)\]
+**Next Frame Adaptation** \[[slides](https://docs.google.com/presentation/d/16Dm7x4g9kMeIYr8WKjlspZlDxDfvvQPmY80fSCkmPlU/edit)\]
+
+**Just In Time** \[[paper](https://arxiv.org/abs/2601.14514)\] \[[slides](https://docs.google.com/presentation/d/1IJnxmdE8Bhhg58ZYsMJfHAdpM3E2vuIPMGbPtYQn0Nc/edit)\]  
+*CPSC 532A: World Models & AI (Kelsey Allen), Nov 2026*
+
+**ETA** \[[paper](https://arxiv.org/abs/2204.02610)\] \[[slides](https://docs.google.com/presentation/d/1GBS92f6hle1iTAmHX8Ud8JSL14ucd-ExrqaXOJ7OF_o/edit)\]  
+*CPSC 532X: Test Time Adaptation + Adaptive Computation (Evan Shelhamer), Oct 2026*
+
+#### Other
+
+**Welding Anomaly Detection** \[[slides](https://docs.google.com/presentation/d/1-bjyRIIQEK67IyJ58lLVDDwrOQrKJEDMA1ZvbJVPn8s/edit)\]  
+*With Jaden Majid, Hieu Le and Irene Berezin*
+
+**Training on test data isn't cheating** \[[paper](https://arxiv.org/abs/1909.13231)\] \[[slides](https://docs.google.com/presentation/d/1jKEHpKrRKVyXp4NpHmzl2tx_nqn5iN18dvS259FXnSo/edit)\]  
+*PLAI reading group, Sep 2026*

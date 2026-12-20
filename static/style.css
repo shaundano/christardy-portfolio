@@ -225,3 +225,20 @@ p {
   max-width: 100%;
   border-radius: 8px;
 }
+
+.talks h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #6b7166;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.talks p {
+  margin: 0 0 0.6rem;
+}
+
+.talks em {
+  font-style: normal;
+  font-size: 0.875rem;
+  color: #6b7166;
+}
