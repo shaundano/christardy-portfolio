@@ -21,7 +21,8 @@ build:
 
 #### Reading Groups
 
-**DAgger** \[[paper](https://arxiv.org/abs/1011.0686)\] \[[slides](https://docs.google.com/presentation/d/1NU3v5xEg278EI-oELvvmpqcUgeTCzy4wEtprcGpl41o/edit)\]
+**DAgger** \[[paper](https://arxiv.org/abs/1011.0686)\] \[[slides](https://docs.google.com/presentation/d/1NU3v5xEg278EI-oELvvmpqcUgeTCzy4wEtprcGpl41o/edit)\]  
+*PLAI reading group, Dec 2026*
 
 **Training on test data isn't cheating** \[[paper](https://arxiv.org/abs/1909.13231)\] \[[slides](https://docs.google.com/presentation/d/1jKEHpKrRKVyXp4NpHmzl2tx_nqn5iN18dvS259FXnSo/edit)\]  
 *PLAI reading group, Sep 2026*
