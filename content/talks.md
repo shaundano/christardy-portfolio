@@ -7,9 +7,11 @@ build:
 
 #### Casually Explained Series
 
-**Computer-Use Agents** \[[slides](https://docs.google.com/presentation/d/1SE-3tj-YhBb6Eb9nzFoD8bDS64I1kacR9oA-M_MaRUU/edit)\]
+**Computer-Use Agents** \[[slides](https://docs.google.com/presentation/d/1SE-3tj-YhBb6Eb9nzFoD8bDS64I1kacR9oA-M_MaRUU/edit)\]  
+*CPSC 532A: World Models & AI (Kelsey Allen)*
 
-**Next Frame Adaptation** \[[slides](https://docs.google.com/presentation/d/16Dm7x4g9kMeIYr8WKjlspZlDxDfvvQPmY80fSCkmPlU/edit)\]
+**Next Frame Adaptation** \[[slides](https://docs.google.com/presentation/d/16Dm7x4g9kMeIYr8WKjlspZlDxDfvvQPmY80fSCkmPlU/edit)\]  
+*CPSC 532X: Test Time Adaptation + Adaptive Computation (Evan Shelhamer)*
 
 **Just In Time** \[[paper](https://arxiv.org/abs/2601.14514)\] \[[slides](https://docs.google.com/presentation/d/1IJnxmdE8Bhhg58ZYsMJfHAdpM3E2vuIPMGbPtYQn0Nc/edit)\]  
 *CPSC 532A: World Models & AI (Kelsey Allen), Nov 2026*
