@@ -17,10 +17,14 @@ build:
 **ETA** \[[paper](https://arxiv.org/abs/2204.02610)\] \[[slides](https://docs.google.com/presentation/d/1GBS92f6hle1iTAmHX8Ud8JSL14ucd-ExrqaXOJ7OF_o/edit)\]  
 *CPSC 532X: Test Time Adaptation + Adaptive Computation (Evan Shelhamer), Oct 2026*
 
+#### Reading Groups
+
+**DAgger** \[[paper](https://arxiv.org/abs/1011.0686)\] \[[slides](https://docs.google.com/presentation/d/1NU3v5xEg278EI-oELvvmpqcUgeTCzy4wEtprcGpl41o/edit)\]
+
+**Training on test data isn't cheating** \[[paper](https://arxiv.org/abs/1909.13231)\] \[[slides](https://docs.google.com/presentation/d/1jKEHpKrRKVyXp4NpHmzl2tx_nqn5iN18dvS259FXnSo/edit)\]  
+*PLAI reading group, Sep 2026*
+
 #### Other
 
 **Welding Anomaly Detection** \[[slides](https://docs.google.com/presentation/d/1-bjyRIIQEK67IyJ58lLVDDwrOQrKJEDMA1ZvbJVPn8s/edit)\]  
 *With Jaden Majid, Hieu Le and Irene Berezin*
-
-**Training on test data isn't cheating** \[[paper](https://arxiv.org/abs/1909.13231)\] \[[slides](https://docs.google.com/presentation/d/1jKEHpKrRKVyXp4NpHmzl2tx_nqn5iN18dvS259FXnSo/edit)\]  
-*PLAI reading group, Sep 2026*
