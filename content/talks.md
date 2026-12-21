@@ -27,7 +27,7 @@ build:
 **Training on test data isn't cheating** \[[paper](https://arxiv.org/abs/1909.13231)\] \[[slides](https://docs.google.com/presentation/d/1jKEHpKrRKVyXp4NpHmzl2tx_nqn5iN18dvS259FXnSo/edit)\]  
 *PLAI reading group, Sep 2026*
 
-#### Other
+#### Coursework
 
 **Welding Anomaly Detection** \[[slides](https://docs.google.com/presentation/d/1-bjyRIIQEK67IyJ58lLVDDwrOQrKJEDMA1ZvbJVPn8s/edit)\]  
-*With Jaden Majid, Hieu Le and Irene Berezin*
+*AI360, UBC, with Jaden Majid, Hieu Le and Irene Berezin*
