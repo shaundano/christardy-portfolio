@@ -18,3 +18,8 @@ Christopher Tardy, Frank Wood
 **PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI**  
 Yingchen He, Christian D. Weilbach, Martyna E. Wojciechowska, Yuxuan Zhang, Frank Wood (Acknowledgement)  
 \[[site](https://plaicraft.ai)\] \[[link](https://arxiv.org/abs/2505.12707)\]
+
+**Improving Robustness for Welding Anomaly Detection**  
+Jaden Majid, Hieu Le, Chris Tardy, Irene Berezin  
+AI 360 coursework, UBC, Dec 2026  
+\[[pdf](/ai360-welding.pdf)\]

@@ -30,4 +30,4 @@ build:
 #### Coursework
 
 **Welding Anomaly Detection** \[[slides](https://docs.google.com/presentation/d/1-bjyRIIQEK67IyJ58lLVDDwrOQrKJEDMA1ZvbJVPn8s/edit)\]  
-*AI360, UBC, with Jaden Majid, Hieu Le and Irene Berezin*
+*AI 360: Deep Learning (Evan Shelhamer, Leonid Sigal)*
